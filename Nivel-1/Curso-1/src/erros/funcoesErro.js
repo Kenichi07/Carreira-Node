@@ -1,7 +1,9 @@
+import chalk from "chalk";
+
 export default function trataErros(erro) {
   if (erro.code === "ENOENT") {
-    throw new Error("Arquivo nao encontrado");
+    throw new Error(chalk.red("Arquivo nao encontrado"));
   } else {
-    return "Erro na aplicacao";
+    return chalk.red("Erro na aplicacao");
   }
 }
